@@ -20,37 +20,37 @@ public final class BattleFactory {
      */
     public static BattleParty createPlayerParty() {
         return new BattleParty(List.of(
-                create("Blaze", 40, 10, 4, 8,
+                create("Blaze", 100, 10, 4, 8,
                         move("Scratch", 6),
                         move("Ember", 9, BattleMove.TargetType.RANGED),
                         move("Tackle", 7),
                         move("Bite", 8)),
 
-                create("Tide", 44, 9, 5, 7,
+                create("Tide", 100, 9, 5, 7,
                         move("Splash", 5, BattleMove.TargetType.RANGED),
                         move("Bubble Beam", 9, BattleMove.TargetType.RANGED),
                         move("Tackle", 7),
                         move("Water Gun", 8, BattleMove.TargetType.RANGED)),
 
-                create("Sprout", 42, 9, 6, 5,
+                create("Sprout", 100, 9, 6, 5,
                         move("Vine Whip", 8, BattleMove.TargetType.RANGED),
                         move("Leech Seed", 6, BattleMove.TargetType.RANGED),
                         move("Tackle", 7),
                         move("Razor Leaf", 9, BattleMove.TargetType.RANGED)),
 
-                create("Zap", 34, 11, 3, 12,
+                create("Zap", 100, 11, 3, 12,
                         move("Spark", 7, BattleMove.TargetType.RANGED),
                         move("Thunder Jolt", 9, BattleMove.TargetType.RANGED),
                         move("Quick Hit", 5),
                         move("Shock Wave", 8, BattleMove.TargetType.RANGED)),
 
-                create("Pebble", 52, 8, 8, 3,
+                create("Pebble", 100, 8, 8, 3,
                         move("Rock Toss", 8, BattleMove.TargetType.RANGED),
                         move("Slam", 9),
                         move("Tackle", 7),
                         move("Stone Edge", 10)),
 
-                create("Gale", 36, 10, 4, 11,
+                create("Gale", 100, 10, 4, 11,
                         move("Gust", 7, BattleMove.TargetType.RANGED),
                         move("Wing Slash", 8),
                         move("Peck", 6),
@@ -72,9 +72,9 @@ public final class BattleFactory {
             throw new IllegalArgumentException("Monster type cannot be null.");
         }
 
-        BattleMonster frontLeft = createEnemy(type, "A", 90, 12, 3, 10);
-        BattleMonster frontRight = createEnemy(type, "B", 90, 12, 3, 10);
-        BattleMonster backCenter = createEnemy(type, "C", 75, 10, 2, 8);
+        BattleMonster frontLeft = createEnemy(type, "A", 90, 12, 3, 5);
+        BattleMonster frontRight = createEnemy(type, "B", 90, 12, 3, 5);
+        BattleMonster backCenter = createEnemy(type, "C", 75, 10, 2, 5);
 
         return new EnemyFormation(
                 new BattleMonster[] {
