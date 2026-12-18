@@ -202,7 +202,7 @@ public class BattleState {
             int targetIndex = targetIndices[slot];
 
             BattleMonster attacker = playerParty.getActive(slot);
-            MoveInstance moveInstance = attacker.getMoveInstance(moveIndex);
+            MoveInstance moveInstance = attacker.getActionMove(moveIndex);
 
             if (moveInstance == null || !isValidTarget(moveInstance.getMove(), targetIndex)) {
                 return;
